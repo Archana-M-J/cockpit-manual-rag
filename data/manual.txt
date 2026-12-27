@@ -1,0 +1,11 @@
+[BATTERY-01] Flashing Red Battery Warning:
+Stop the vehicle safely as soon as traffic permits. Do not continue high-speed driving.
+Check for high-voltage thermal alerts on the cockpit HMI and contact Roadside Assistance.
+
+[BRAKE-02] Regenerative Braking Reduced:
+Battery state-of-charge near 100% or low ambient temperature can temporarily reduce regen.
+Mechanical friction brakes remain active; maintain safe following distance.
+
+[HMI-03] Infotainment Screen Frozen:
+Press and hold the cockpit power/volume rotary knob for 10 seconds to soft-restart the HMI.
+Instrument cluster safety warnings remain independent on the real-time controller.
